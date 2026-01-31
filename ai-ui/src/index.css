@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f9fafb;
+  color: #111827;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.mail-loading {
+  color: #6b7280;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+  animation: pulse 1s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0% { opacity: 0.4; }
+  50% { opacity: 1; }
+  100% { opacity: 0.4; }
+}
+
+.resizer {
+  width: 5px;
+  cursor: col-resize;
+  background: rgba(229, 231, 235, 0.5);
+  transition: background 0.2s;
+}
+.resizer:hover {
+  background: rgba(59, 130, 246, 0.7);
+}
+.sidebar-panel,
+.mail-list-panel,
+.mail-preview-panel {
+  overflow: auto;
+  height: 100%;
+}
+
+/* Scrollbar styles — Mail Pane only */
+.mail-scroll::-webkit-scrollbar {
+  width: 10px;
+}
+
+/* Light mode scrollbar */
+.mail-scroll::-webkit-scrollbar-track {
+  background: #f3f4f6; /* gray-100 */
+}
+
+.mail-scroll::-webkit-scrollbar-thumb {
+  background: #d1d5db; /* gray-300 */
+  border-radius: 10px;
+  border: 2px solid #f3f4f6;
+}
+
+.mail-scroll::-webkit-scrollbar-thumb:hover {
+  background: #9ca3af; /* gray-400 */
+}
+
+/* Dark mode scrollbar */
+.dark .mail-scroll::-webkit-scrollbar-track {
+  background: #0f172a; /* slate-950 */
+}
+
+.dark .mail-scroll::-webkit-scrollbar-thumb {
+  background: #334155; /* slate-700 */
+  border: 2px solid #0f172a;
+}
+
+.dark .mail-scroll::-webkit-scrollbar-thumb:hover {
+  background: #475569; /* slate-600 */
+}
+
+/* Firefox support */
+.mail-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #d1d5db #f3f4f6;
+}
+
+.dark .mail-scroll {
+  scrollbar-color: #334155 #0f172a;
+}
+
+/* Hide scrollbar for category tabs */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}

@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+pydantic
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+cryptography
+openai
+faiss-cpu
+python-multipart
+python-dateutil
